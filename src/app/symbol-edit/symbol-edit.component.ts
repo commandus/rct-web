@@ -35,7 +35,7 @@ export class SymbolEditComponent implements OnInit {
       ],
       description: [this.value ? this.value.description : '', []
       ],
-      unit: [this.value ? this.value.unit : '', []
+      unit_of_measurement: [this.value ? this.value.unit_of_measurement : '', []
       ],
       pow10: [this.value ? this.value.pow10 : '', []
       ]

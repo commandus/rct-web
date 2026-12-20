@@ -24,7 +24,7 @@ export class SymbolTableComponent {
   public ds: SymbolDataSource;
   public selection = new SelectionModel<number>(true, []);
   public selectionMode = 0; // 0- manually selected, 1- select all, 2- unselect all
-  public displayedColumns: string[] = ['id', 'sym', 'description', 'unit', 'pow10'];
+  public displayedColumns: string[] = ['id', 'sym', 'description', 'unit_of_measurement', 'pow10'];
   
   constructor(
       public rcr: RcrJsonService,

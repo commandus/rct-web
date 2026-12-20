@@ -4,7 +4,7 @@ export class Symbol {
     public id = 0;
     public sym = '';
     public description = '';
-    public unit = '';
+    public unit_of_measurement = '';
     public pow10 = 0;                            ///< power of 10
 
     constructor(value: any = {}) {
@@ -34,7 +34,7 @@ export class Symbol {
         this.id = 0;
         this.sym = '';
         this.description = '';
-        this.unit = '';
+        this.unit_of_measurement = '';
         this.pow10 = 0;                            ///< power of 10
     }
 
